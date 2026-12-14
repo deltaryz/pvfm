@@ -1,5 +1,9 @@
 # Project Instructions
 
+## This Isn't AI Slop
+
+We are not "vibe coding" PVFM. Agent assistance is for bug testing, tedious restructuring, and other adjacent support. All primary app logic is hand-written code.
+
 ## Use Git
 
 Commit regularly to ensure destructive edits can always be reverted. Always set your AI model name as the git author to differentiate from the user's commits:
